@@ -1,4 +1,4 @@
-# Bamboo - Order Processing Workflow
+# Order Processing Workflow - Error Handling
 
 A Python example using the [Temporal](https://temporal.io) SDK that illustrates three patterns for building resilient workflows:
 
